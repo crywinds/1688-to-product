@@ -1,0 +1,6 @@
+{
+  "name": "1688 to WooCommerce Converter",
+  "description": "Extract product data from 1688.com HTML source code and convert it into a WooCommerce-compatible CSV format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
